@@ -7466,5 +7466,30 @@
     "content_type": "single_image",
     "created_at": "2026-11-27T22:13:18.426539+00:00",
     "status": "pending"
+  },
+  {
+    "category": "research & summarizing information",
+    "tool_name": "Research AI",
+    "caption": "Feeling overwhelmed by endless research papers and articles?  We've all been there, spending hours trying to find the core information.\n\nBut what if you could get the essential takeaways in seconds?  AI tools are revolutionizing how we consume and understand information, making complex topics accessible and saving you precious time.\n\nReady to boost your productivity and make smarter decisions faster? This carousel shows you how.",
+    "hashtags": "#AItools #ArtificialIntelligence #Research #Summarization #Productivity #Tech #Innovation #FutureTech #Knowledge #Learning #AIforGood #SmartTools #InformationOverload #DataAnalysis #Efficiency #StudyHacks #WorkSmarter #DigitalTools #AIRevolution #TechTrends",
+    "image_paths": [
+      "posts/single/1795867908_carousel_slide_1.png",
+      "posts/single/1795867908_carousel_slide_2.png",
+      "posts/single/1795867908_carousel_slide_3.png",
+      "posts/single/1795867908_carousel_slide_4.png",
+      "posts/single/1795867908_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1795867908_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1795867908_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1795867908_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1795867908_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1795867908_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2026-11-28T12:11:48.887071+00:00",
+    "status": "pending"
   }
 ]
