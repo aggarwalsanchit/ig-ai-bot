@@ -7522,5 +7522,22 @@
     "content_type": "reel",
     "created_at": "2026-11-28T17:03:18.833155+00:00",
     "status": "pending"
+  },
+  {
+    "category": "design & visuals",
+    "tool_name": "Canva Magic Switch",
+    "caption": "Tired of making the same graphic over and over for different apps? It's a big time drain.\n\nCanva's Magic Switch is a game-changer. Just upload your design and choose where else you need it. Boom! It instantly resizes and restyles your work.  Super easy and super fast.",
+    "hashtags": "#AItools #DesignAI #Canva #GraphicDesign #MarketingTools #SocialMediaDesign #ContentCreation #TimeSaver #Productivity #AIforBusiness #DesignTips #CreativeTools #SmallBusinessTools #DigitalMarketing",
+    "image_paths": [
+      "posts/single/1795900271_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1795900271_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-11-28T21:11:11.723008+00:00",
+    "status": "pending"
   }
 ]
