@@ -7564,5 +7564,36 @@
     "content_type": "carousel",
     "created_at": "2026-11-29T12:25:13.609133+00:00",
     "status": "pending"
+  },
+  {
+    "category": "writing & content creation",
+    "tool_name": "AI Writer Pro",
+    "caption": "Struggling to get your thoughts down? AI writing tools are here to revolutionize your content creation process. Imagine effortlessly generating blog posts, social media captions, and even entire articles in a fraction of the time.\n\nStop battling the blank page and start creating. These tools help you brainstorm, refine your ideas, and overcome writer's block, allowing you to focus on what truly matters: your message.",
+    "hashtags": "#AIwriting #ContentCreation #WritingTools #AItools #DigitalMarketing #Copywriting #SocialMediaMarketing #BlogWriting #Productivity #CreativeWriting #AIforCreators #MarketingTips #FutureOfWork #TechTools",
+    "image_paths": [
+      "posts/reel/1795971746_reel_scene_1.png",
+      "posts/reel/1795971746_reel_scene_2.png",
+      "posts/reel/1795971746_reel_scene_3.png",
+      "posts/reel/1795971746_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1795971746_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1795971746_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1795971746_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1795971746_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1795971746.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1795971746.mp4",
+    "text_overlays": [
+      "Writer's block gone! \u26a1",
+      "Blog posts in minutes! \u23f0",
+      "Social media magic! \ud83e\ude84",
+      "Boost your ideas! \ud83d\udca1"
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2026-11-29T17:02:26.116297+00:00",
+    "status": "pending"
   }
 ]
