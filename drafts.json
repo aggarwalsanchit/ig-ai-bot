@@ -7643,5 +7643,22 @@
     "content_type": "reel",
     "created_at": "2026-11-30T14:14:58.281813+00:00",
     "status": "pending"
+  },
+  {
+    "category": "scheduling & meetings",
+    "tool_name": "Calendly",
+    "caption": "Tired of endless emails to schedule one meeting? It's a huge time suck.\n\nCalendly makes it super easy. You share a link. Others pick a time that works for them, right on your calendar. Boom! Meeting booked. No more waiting for replies.",
+    "hashtags": "#AItools #Scheduling #MeetingTips #Productivity #TimeSaver #WorkSmart #Automation #BusinessTools #Efficiency #GetMoreDone #Calendly #MeetingHacks #AdminHacks #ProfessionalDevelopment #AIforBusiness #SmartWork",
+    "image_paths": [
+      "posts/single/1796074423_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796074423_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-11-30T21:33:43.462278+00:00",
+    "status": "pending"
   }
 ]
