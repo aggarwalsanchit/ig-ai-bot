@@ -7660,5 +7660,22 @@
     "content_type": "single_image",
     "created_at": "2026-11-30T21:33:43.462278+00:00",
     "status": "pending"
+  },
+  {
+    "category": "design & visuals",
+    "tool_name": "Canva Magic Eraser",
+    "caption": "Ever take a great photo, but something in the background ruins it? Like a random person, a trash can, or a weird sign? It's so annoying when that happens.\n\nNow, Canva has a tool called Magic Eraser. You just paint over the thing you want gone, and poof! It disappears. It's like magic, but it's just smart AI. This saves so much time compared to editing in fancy software.",
+    "hashtags": "#AItools #Canva #GraphicDesign #PhotoEditing #AIforDesign #ContentCreation #Visuals #DesignTips #EasyEditing #Productivity #CreativeTools #DigitalArt #PhotoMagic #AIinAction #SmallBusinessTools #MarketingTips",
+    "image_paths": [
+      "posts/single/1796097802_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796097802_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-01T04:03:22.550696+00:00",
+    "status": "pending"
   }
 ]
