@@ -7694,5 +7694,22 @@
     "content_type": "single_image",
     "created_at": "2026-12-01T21:51:08.416449+00:00",
     "status": "pending"
+  },
+  {
+    "category": "writing & content creation",
+    "tool_name": "Jasper AI",
+    "caption": "Struggling to get your blog posts written?  You know you need to post often, but finding the time is hard.  It feels like hours just staring at a blank screen.\n\nJasper AI can help. It's an AI writing assistant that can generate blog post drafts for you.  You give it a topic, and it gives you a starting point.  This saves you so much time on the initial writing. You can then focus on making it perfect.",
+    "hashtags": "#AItools #contentcreation #writingai #bloggingtips #AIwriting #marketingtools # JasperAI #timesaver #productivity #digitalmarketing #contentstrategy #smallbusiness #entrepreneur #writerslife #AIforbusiness #worksmart",
+    "image_paths": [
+      "posts/single/1796191124_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796191124_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-02T05:58:44.115784+00:00",
+    "status": "pending"
   }
 ]
