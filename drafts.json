@@ -7778,5 +7778,36 @@
     "content_type": "carousel",
     "created_at": "2026-12-03T10:26:59.710250+00:00",
     "status": "pending"
+  },
+  {
+    "category": "design & visuals",
+    "tool_name": "Midjourney/DALL-E 3",
+    "caption": "Tired of plain old images? AI design tools are here to revolutionize your content game! Imagine bringing your wildest ideas to life with just a few words. From eye-catching social media graphics to breathtaking illustrations, the possibilities are truly limitless.\n\nStop spending hours on complex design software. Let AI do the heavy lifting and unlock a world of visual magic. Get ready to impress your audience and make your brand stand out like never before!",
+    "hashtags": "#AIArt #AIDesign #GenerativeAI #VisualContent #DigitalArt #CreativeTools #AIforCreators #ContentCreation #DesignInspo #MarketingTools #SocialMediaGraphics #AICommunity #Innovation #FutureOfDesign",
+    "image_paths": [
+      "posts/reel/1796313613_reel_scene_1.png",
+      "posts/reel/1796313613_reel_scene_2.png",
+      "posts/reel/1796313613_reel_scene_3.png",
+      "posts/reel/1796313613_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796313613_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796313613_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796313613_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796313613_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1796313613.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1796313613.mp4",
+    "text_overlays": [
+      "Dream It, Create It!",
+      "Endless Visuals Await!",
+      "Boost Your Brand!",
+      "Design Made Easy!"
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2026-12-03T16:00:13.422103+00:00",
+    "status": "pending"
   }
 ]
