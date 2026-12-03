@@ -7753,5 +7753,30 @@
     "content_type": "single_image",
     "created_at": "2026-12-03T02:57:13.090063+00:00",
     "status": "pending"
+  },
+  {
+    "category": "scheduling & meetings",
+    "tool_name": "AI Schedulers",
+    "caption": "Tired of the constant back-and-forth to schedule meetings? It's a productivity drain we all face.\n\nAI scheduling tools are here to revolutionize your workflow. They find the perfect times, manage your calendar, and eliminate the email ping pong. Imagine more focus time and less administrative hassle.\n\nReady to ditch the scheduling stress and reclaim your day? Explore how AI can transform your meetings. Check out our link in bio to learn more!",
+    "hashtags": "#AItools #ArtificialIntelligence #Productivity #MeetingScheduler #Automation #TimeManagement #WorkSmarter #FutureOfWork #TechTools #BusinessProductivity #AIforBusiness #SmartCalendar #Efficiency #Delegation #MeetingManagement #AIRevolution #GetMoreDone",
+    "image_paths": [
+      "posts/single/1796293619_carousel_slide_1.png",
+      "posts/single/1796293619_carousel_slide_2.png",
+      "posts/single/1796293619_carousel_slide_3.png",
+      "posts/single/1796293619_carousel_slide_4.png",
+      "posts/single/1796293619_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796293619_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796293619_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796293619_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796293619_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796293619_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2026-12-03T10:26:59.710250+00:00",
+    "status": "pending"
   }
 ]
