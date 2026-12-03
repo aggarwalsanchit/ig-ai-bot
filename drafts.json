@@ -7736,5 +7736,22 @@
     "content_type": "carousel",
     "created_at": "2026-12-02T11:56:12.140239+00:00",
     "status": "pending"
+  },
+  {
+    "category": "research & summarizing information",
+    "tool_name": "ChatGPT",
+    "caption": "Tired of drowning in long articles?  There's a super easy way to get the main points without reading everything.\n\nJust copy and paste the text into ChatGPT and ask it to summarize.  It's like having a personal assistant for your reading list.  Get the gist in seconds, not hours.\n\nThis is perfect for students, researchers, or anyone who needs to quickly understand complex information.  Spend less time reading and more time doing.",
+    "hashtags": "#AItools #ChatGPT #Productivity #TimeSaver #Summarization #ResearchTips #WorkSmarter #InformationOverload #GetMoreDone #LearningHacks #StudentLife #BusinessTips #Efficiency #AIforWork #QuickTips #InfoDump",
+    "image_paths": [
+      "posts/single/1796266633_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796266633_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-03T02:57:13.090063+00:00",
+    "status": "pending"
   }
 ]
