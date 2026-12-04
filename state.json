@@ -1,17 +1,17 @@
 {
-  "category_index": 0,
+  "category_index": 1,
   "telegram_offset": 717136458,
   "failed_attempts": 0,
   "last_skip_time": null,
-  "total_generated": 299,
+  "total_generated": 300,
   "total_published": 6,
   "total_skipped": 1,
-  "last_post_time": "2026-12-04T04:43:04.579657",
+  "last_post_time": "2026-12-04T17:12:32.188600",
   "posts_today": {
     "single_image": 65,
     "carousel": 95,
-    "reel": 139
+    "reel": 140
   },
   "date": "2026-08-25",
-  "content_type_counter": 299
+  "content_type_counter": 300
 }
