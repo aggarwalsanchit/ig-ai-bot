@@ -7899,5 +7899,36 @@
     "content_type": "carousel",
     "created_at": "2026-12-05T12:29:01.180550+00:00",
     "status": "pending"
+  },
+  {
+    "category": "scheduling & meetings",
+    "tool_name": "AI Schedulers",
+    "caption": "Tired of the endless back-and-forth to schedule a simple meeting? Let AI take the reins!\n\nImagine a world where your calendar magically fills itself, finding the best times for everyone involved. Say goodbye to those frustrating email chains and hello to seamless coordination. \n\nReclaim your valuable time and energy. Focus on productive discussions, not administrative tasks. Discover the power of AI for effortless scheduling.",
+    "hashtags": "#AItools #MeetingScheduler #ProductivityHacks #TimeManagement #ArtificialIntelligence #BusinessTools #WorkSmart #AIforBusiness #FutureofWork #Automation #SmartTools #Efficiency #CalendarManagement #DigitalTools #AIRevolution",
+    "image_paths": [
+      "posts/reel/1796491309_reel_scene_1.png",
+      "posts/reel/1796491309_reel_scene_2.png",
+      "posts/reel/1796491309_reel_scene_3.png",
+      "posts/reel/1796491309_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796491309_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796491309_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796491309_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796491309_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1796491309.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1796491309.mp4",
+    "text_overlays": [
+      "End meeting madness",
+      "AI finds the perfect slot",
+      "Automated invites & reminders",
+      "Focus on what matters"
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2026-12-05T17:21:49.718048+00:00",
+    "status": "pending"
   }
 ]
