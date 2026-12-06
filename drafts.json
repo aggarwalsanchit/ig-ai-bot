@@ -7972,5 +7972,36 @@
     "content_type": "carousel",
     "created_at": "2026-12-06T12:25:37.585571+00:00",
     "status": "pending"
+  },
+  {
+    "category": "writing & content creation",
+    "tool_name": "AI Writer",
+    "caption": "Struggling to keep up with content demands? Feeling the pressure of endless blog posts, social media updates, and marketing copy?\n\nDiscover how AI writing tools can be your secret weapon. From sparking initial ideas to polishing your final drafts, these tools are designed to make your content creation process smoother and more efficient than ever before.",
+    "hashtags": "#AIwriting #ContentCreation #AItools #MarketingAI #SocialMediaAI #Copywriting #ContentStrategy #DigitalMarketing #AIforBusiness #ProductivityTools #TechTools #FutureOfContent #AIRevolution #WritingAssistant",
+    "image_paths": [
+      "posts/reel/1796577578_reel_scene_1.png",
+      "posts/reel/1796577578_reel_scene_2.png",
+      "posts/reel/1796577578_reel_scene_3.png",
+      "posts/reel/1796577578_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796577578_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796577578_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796577578_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796577578_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1796577578.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1796577578.mp4",
+    "text_overlays": [
+      "Brainstorming? \ud83e\udde0",
+      "Drafting magic! \u2728",
+      "Editing power-up! \ud83d\ude80",
+      "Content done! \u2705"
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2026-12-06T17:19:38.592762+00:00",
+    "status": "pending"
   }
 ]
