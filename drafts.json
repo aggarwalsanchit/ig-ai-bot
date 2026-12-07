@@ -8051,5 +8051,22 @@
     "content_type": "reel",
     "created_at": "2026-12-07T14:01:31.276419+00:00",
     "status": "pending"
+  },
+  {
+    "category": "scheduling & meetings",
+    "tool_name": "Calendly",
+    "caption": "Ugh, trying to schedule meetings can feel like a full-time job itself. Endless emails, back-and-forth, and still no time that works for everyone. It's a huge time drain for everyone involved.\n\nBut what if you could just share a link and let people pick a time that works for them? That's where Calendly comes in! It connects to your calendar and shows your available slots. People click your link, choose a time, and boom \u2013 it's booked. No more emailing back and forth. Seriously, it's a game changer for busy schedules.",
+    "hashtags": "#AItools #Scheduling #Meetings #Productivity #TimeSaver #WorkSmarter #BusinessTools #Automation #AIforBusiness #Calendly #MeetingHacks #GetMoreDone #EffortlessScheduling #SmartTools",
+    "image_paths": [
+      "posts/single/1796680927_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796680927_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-07T22:02:07.304381+00:00",
+    "status": "pending"
   }
 ]
