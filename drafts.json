@@ -8020,5 +8020,36 @@
     "content_type": "single_image",
     "created_at": "2026-12-06T21:26:00.460010+00:00",
     "status": "pending"
+  },
+  {
+    "category": "research & summarizing information",
+    "tool_name": "AI Summarizer",
+    "caption": "Feeling buried under a mountain of information? AI research tools are here to save the day!\n\nSay goodbye to hours of scrolling and hello to instant summaries. Get the core insights without the fluff, so you can focus on what truly matters. Your brain will thank you!",
+    "hashtags": "#AItools #AISummarizer #ResearchTools #ProductivityHacks #InformationOverload #StudyHacks #WorkSmarter #AIforStudents #AISolutions #LearningTools #TechTips #DigitalTools #Efficiency #Knowledge",
+    "image_paths": [
+      "posts/reel/1796652091_reel_scene_1.png",
+      "posts/reel/1796652091_reel_scene_2.png",
+      "posts/reel/1796652091_reel_scene_3.png",
+      "posts/reel/1796652091_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796652091_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796652091_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796652091_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796652091_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1796652091.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1796652091.mp4",
+    "text_overlays": [
+      "Endless Articles?",
+      "AI Reads It!",
+      "Key Points Only",
+      "Save Your Time!"
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2026-12-07T14:01:31.276419+00:00",
+    "status": "pending"
   }
 ]
