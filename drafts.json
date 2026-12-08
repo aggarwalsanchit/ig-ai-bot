@@ -8085,5 +8085,36 @@
     "content_type": "single_image",
     "created_at": "2026-12-08T03:06:31.468781+00:00",
     "status": "pending"
+  },
+  {
+    "category": "data entry & spreadsheets",
+    "tool_name": "AI Data Wizards",
+    "caption": "Tired of drowning in spreadsheets and endless data entry? \ud83d\ude29 We get it! Spending hours typing and organizing can feel like a time warp. But what if there was a better way?",
+    "hashtags": "#AItools #DataEntry #Spreadsheets #Automation #Productivity #TechTips #AIforBusiness #WorkSmarter #DigitalTransformation #FutureOfWork #AIRevolution #DataManagement #BusinessTools #Efficiency",
+    "image_paths": [
+      "posts/reel/1796741338_reel_scene_1.png",
+      "posts/reel/1796741338_reel_scene_2.png",
+      "posts/reel/1796741338_reel_scene_3.png",
+      "posts/reel/1796741338_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796741338_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796741338_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796741338_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796741338_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1796741338.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1796741338.mp4",
+    "text_overlays": [
+      "Manual Data Entry",
+      "So Slow! \ud83d\udc22",
+      "AI Automates It!",
+      "Fast & Accurate! \u26a1"
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2026-12-08T14:48:58.947072+00:00",
+    "status": "pending"
   }
 ]
