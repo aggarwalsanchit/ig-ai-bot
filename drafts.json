@@ -8068,5 +8068,22 @@
     "content_type": "single_image",
     "created_at": "2026-12-07T22:02:07.304381+00:00",
     "status": "pending"
+  },
+  {
+    "category": "design & visuals",
+    "tool_name": "Canva Magic Edit",
+    "caption": "This is a huge time saver for social media posts, presentations, or even just fixing personal photos.  Try it out!",
+    "hashtags": "#AItools #design #Canva #photoediting #graphicdesign #AIinbusiness #visuals #contentcreation #designhacks #easydesign #AIforcreators #marketingtools #smallbusiness #productivity #AIsoftware #visualmarketing",
+    "image_paths": [
+      "posts/single/1796699191_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796699191_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-08T03:06:31.468781+00:00",
+    "status": "pending"
   }
 ]
