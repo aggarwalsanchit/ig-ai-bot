@@ -8181,5 +8181,22 @@
     "content_type": "reel",
     "created_at": "2026-12-09T17:13:39.267439+00:00",
     "status": "pending"
+  },
+  {
+    "category": "scheduling & meetings",
+    "tool_name": "Calendly",
+    "caption": "Tired of endless email chains trying to find a meeting time? It\u2019s a huge time sink.\n\nCalendly is your secret weapon. You set your availability, and share a link. Anyone can pick a slot that works for them. No more guessing, no more wasted time.\n\nGet your calendar under control and focus on what matters.",
+    "hashtags": "#AItools #Scheduling #Meetings #Productivity #WorkHacks #TimeSaver #Automation #Calendar #SmallBusiness #RemoteWork #Efficiency #MeetingTips #AIforWork #GetMoreDone #SmartScheduling #AIinBusiness",
+    "image_paths": [
+      "posts/single/1796859285_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796859285_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-09T23:34:45.874475+00:00",
+    "status": "pending"
   }
 ]
