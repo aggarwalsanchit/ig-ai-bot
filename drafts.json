@@ -8133,5 +8133,22 @@
     "content_type": "single_image",
     "created_at": "2026-12-08T20:40:27.365954+00:00",
     "status": "pending"
+  },
+  {
+    "category": "coding & debugging",
+    "tool_name": "GitHub Copilot",
+    "caption": "Tired of typing the same code over and over? GitHub Copilot is like having a coding buddy who knows what you're thinking.\n\nIt watches what you write and suggests whole lines or even blocks of code. This helps you write code faster and with fewer errors. It's great for repetitive tasks or when you're learning a new language.",
+    "hashtags": "#GitHubCopilot #AICoding #ProgrammingHelp #DeveloperTools #CodeAssistant #CodingHacks #SoftwareDevelopment #SaveTime #Productivity #TechTips #AIforDevelopers #Programming",
+    "image_paths": [
+      "posts/single/1796775269_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796775269_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-09T00:14:29.307194+00:00",
+    "status": "pending"
   }
 ]
