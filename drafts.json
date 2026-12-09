@@ -8150,5 +8150,36 @@
     "content_type": "single_image",
     "created_at": "2026-12-09T00:14:29.307194+00:00",
     "status": "pending"
+  },
+  {
+    "category": "research & summarizing information",
+    "tool_name": "AI Summarizers",
+    "caption": "Feeling overwhelmed by endless articles and research papers?  Wish you could grasp the key takeaways in seconds, not hours?\n\nAI summarizers are your secret weapon!  Simply feed them your text, and watch as they condense complex information into digestible summaries.  Perfect for students, professionals, and anyone who wants to stay informed without the endless reading marathon.",
+    "hashtags": "#AItools #AISummarizer #ResearchTips #StudyHacks #ProductivityBoost #InformationOverload #LearningAI #FutureOfLearning #SmartTools #DigitalNomad #StudentLife #WorkSmarter #ContentCreator #AIRevolution #TechTools #KnowledgeIsPower",
+    "image_paths": [
+      "posts/reel/1796836419_reel_scene_1.png",
+      "posts/reel/1796836419_reel_scene_2.png",
+      "posts/reel/1796836419_reel_scene_3.png",
+      "posts/reel/1796836419_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796836419_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796836419_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796836419_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1796836419_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1796836419.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1796836419.mp4",
+    "text_overlays": [
+      "Mountains of info \u26f0\ufe0f",
+      "Paste it in! \ud83d\uddb1\ufe0f",
+      "Instant summary! \u2728",
+      "Knowledge unlocked! \ud83d\ude80"
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2026-12-09T17:13:39.267439+00:00",
+    "status": "pending"
   }
 ]
