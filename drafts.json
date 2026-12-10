@@ -8198,5 +8198,22 @@
     "content_type": "single_image",
     "created_at": "2026-12-09T23:34:45.874475+00:00",
     "status": "pending"
+  },
+  {
+    "category": "design & visuals",
+    "tool_name": "Midjourney",
+    "caption": "Ever need a special picture for your project but don't have the skills or time to make it? Midjourney is your secret weapon.  You just tell it what you want in plain words, and it creates amazing, original art for you in seconds.\n\nThink about all the presentations, social media posts, or website banners you need visuals for. Instead of hiring someone or struggling yourself, you can get exactly what you imagine. It's like having a personal artist on demand, ready to bring your ideas to life.",
+    "hashtags": "#AItools #AIDesign #GraphicDesign #Visuals #ImageGeneration #MarketingTools #SmallBusiness #ContentCreation #DesignIdeas #AIart #CreativeTools #ProductivityHacks #TimeSaver #DigitalArt #AIforCreatives #DesignSoftware",
+    "image_paths": [
+      "posts/single/1796876729_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796876729_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-10T04:25:29.803386+00:00",
+    "status": "pending"
   }
 ]
