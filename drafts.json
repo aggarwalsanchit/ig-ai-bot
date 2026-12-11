@@ -8274,5 +8274,22 @@
     "content_type": "carousel",
     "created_at": "2026-12-11T06:43:43.831951+00:00",
     "status": "pending"
+  },
+  {
+    "category": "research & summarizing information",
+    "tool_name": "Perplexity AI",
+    "caption": "Tired of clicking through page after page to find what you need?  It's a huge time drain.\n\nPerplexity AI is like a super-smart research assistant. You ask it a question, and it gives you a clear, concise answer with links to where it found the info. No more digging!",
+    "hashtags": "AItools AIresearch research AIassistant productivity time-saver information summarization knowledge learning smarttools work hacks smartwork getshitdone",
+    "image_paths": [
+      "posts/single/1797019167_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797019167_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-11T19:59:27.669664+00:00",
+    "status": "pending"
   }
 ]
