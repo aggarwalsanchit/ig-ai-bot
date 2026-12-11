@@ -8232,5 +8232,22 @@
     "content_type": "single_image",
     "created_at": "2026-12-10T18:46:19.690687+00:00",
     "status": "pending"
+  },
+  {
+    "category": "writing & content creation",
+    "tool_name": "Jasper AI",
+    "caption": "Do you hate starting from zero?  Writer's block can really slow down your work.  It takes ages to get the first words down.\n\nJasper AI is your writing buddy.  Tell it what you want to write about. It will give you great first drafts in seconds.  You can then edit it to make it perfect.  Get your ideas out there quicker!",
+    "hashtags": "#AItools #writingtools #contentcreation #artificialintelligence #marketing #blogging #socialmedia #productivity #timemanagement #worksmart #AIforbusiness #contentmarketing #writingsupport #digitalmarketing #smallbusiness",
+    "image_paths": [
+      "posts/single/1796953526_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796953526_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-11T01:45:26.241370+00:00",
+    "status": "pending"
   }
 ]
