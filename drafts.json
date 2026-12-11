@@ -8249,5 +8249,30 @@
     "content_type": "single_image",
     "created_at": "2026-12-11T01:45:26.241370+00:00",
     "status": "pending"
+  },
+  {
+    "category": "coding & debugging",
+    "tool_name": "Code Genius AI",
+    "caption": "Struggling with endless lines of code and frustrating bugs? We've got a game-changer for you! AI is revolutionizing how we code and debug, making the process smoother and faster than ever before.\n\nImagine a coding companion that spots errors before you do and suggests elegant solutions. This isn't the future; it's here now. Discover how AI can transform your development cycle and free up your time for innovation.",
+    "hashtags": "#AItools #Coding #Debugging #SoftwareDevelopment #Programmer #Tech #Innovation #ArtificialIntelligence #CodeHelper #DeveloperTools #Productivity #TechTips #FutureOfCode #ProgrammingTips #AIinTech #MachineLearning #DevLife #CodeOptimizer #SmartCoding",
+    "image_paths": [
+      "posts/single/1796971423_carousel_slide_1.png",
+      "posts/single/1796971423_carousel_slide_2.png",
+      "posts/single/1796971423_carousel_slide_3.png",
+      "posts/single/1796971423_carousel_slide_4.png",
+      "posts/single/1796971423_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796971423_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796971423_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796971423_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796971423_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1796971423_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2026-12-11T06:43:43.831951+00:00",
+    "status": "pending"
   }
 ]
