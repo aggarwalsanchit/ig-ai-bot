@@ -8308,5 +8308,30 @@
     "content_type": "single_image",
     "created_at": "2026-12-12T01:44:07.789109+00:00",
     "status": "pending"
+  },
+  {
+    "category": "design & visuals",
+    "tool_name": "Visual AI",
+    "caption": "Unleash your inner designer with the power of AI. Tired of design bottlenecks and endless editing? Imagine generating beautiful visuals in a fraction of the time.\n\nThis carousel explores how AI tools are changing the game for designers and creators. From concept to creation, AI can help you bring your ideas to life faster and more efficiently than ever before.\n\nReady to see how? Keep swiping to discover the magic!",
+    "hashtags": "#AItools #AIDesign #GraphicDesign #VisualAI #CreativeAI #AIart #DesignTech #DigitalArt #AIcreativity #DesignInspiration #AIforCreatives #VisualContent #ArtTech #AIrevolution #FutureOfDesign #ContentCreation #TechTools #DesignSoftware",
+    "image_paths": [
+      "posts/single/1797057641_carousel_slide_1.png",
+      "posts/single/1797057641_carousel_slide_2.png",
+      "posts/single/1797057641_carousel_slide_3.png",
+      "posts/single/1797057641_carousel_slide_4.png",
+      "posts/single/1797057641_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797057641_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797057641_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797057641_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797057641_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797057641_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2026-12-12T06:40:41.251476+00:00",
+    "status": "pending"
   }
 ]
