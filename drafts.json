@@ -8291,5 +8291,22 @@
     "content_type": "single_image",
     "created_at": "2026-12-11T19:59:27.669664+00:00",
     "status": "pending"
+  },
+  {
+    "category": "scheduling & meetings",
+    "tool_name": "Calendly",
+    "caption": "Tired of endless back-and-forth emails to schedule meetings? It's a time sink!  Your calendar can be a battlefield trying to find a spot that works for everyone.  This wastes valuable work time.",
+    "hashtags": "#AItools #Scheduling #Meetings #Productivity #Automation #TimeSaver #WorkLife #BusinessHacks #SmallBusiness #Teamwork #Efficiency #GetMoreDone #Calendly",
+    "image_paths": [
+      "posts/single/1797039847_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797039847_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-12T01:44:07.789109+00:00",
+    "status": "pending"
   }
 ]
