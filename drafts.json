@@ -8350,5 +8350,22 @@
     "content_type": "single_image",
     "created_at": "2026-12-12T18:48:04.628928+00:00",
     "status": "pending"
+  },
+  {
+    "category": "writing & content creation",
+    "tool_name": "Jasper",
+    "caption": "Struggling to get your writing done?  Blogging, social media posts, or website copy can be a real grind.  Spending hours staring at a blank page is the worst.\n\nMeet Jasper. It's an AI writing assistant that makes content creation easy.  You just tell it what you need, and it helps you write it. Think of it as a super-smart helper for your words.\n\nThis tool has tons of templates for different writing needs.  Need a blog post outline? A catchy social media caption? Jasper can do it.  It really speeds up the process so you can focus on other important things.",
+    "hashtags": "#AIwriting #ContentCreation #JasperAI #MarketingTools #SmallBusiness #Productivity #WriterTools #AIforBusiness #SaveTime #WorkSmarter #DigitalMarketing #ContentMarketing #AItools #BloggingTips #SocialMediaMarketing #FreelanceWriter",
+    "image_paths": [
+      "posts/single/1797121267_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797121267_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-13T00:21:07.261012+00:00",
+    "status": "pending"
   }
 ]
