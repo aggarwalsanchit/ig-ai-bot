@@ -8384,5 +8384,36 @@
     "content_type": "single_image",
     "created_at": "2026-12-13T05:19:35.539597+00:00",
     "status": "pending"
+  },
+  {
+    "category": "research & summarizing information",
+    "tool_name": "AI Summarizer",
+    "caption": "Feeling overwhelmed by the sheer volume of information out there? Your research just got a major upgrade! Imagine instantly getting the core ideas from lengthy documents, articles, or even entire books.\n\nAI summarization tools are here to transform your workflow, helping you absorb more knowledge in less time. Spend less time reading and more time acting on what you learn.",
+    "hashtags": "#AItools #AISummarizer #ResearchHacks #Productivity #LearnFaster #InformationOverload #StudyTips #KnowledgeIsPower #AIforStudents #AIforProfessionals #TechTools #SmartLearning #Efficiency #ContentCreation",
+    "image_paths": [
+      "posts/reel/1797185821_reel_scene_1.png",
+      "posts/reel/1797185821_reel_scene_2.png",
+      "posts/reel/1797185821_reel_scene_3.png",
+      "posts/reel/1797185821_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797185821_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797185821_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797185821_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797185821_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1797185821.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1797185821.mp4",
+    "text_overlays": [
+      "Endless articles?",
+      "AI digests it.",
+      "Key points revealed.",
+      "Save precious time."
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2026-12-13T18:17:01.063296+00:00",
+    "status": "pending"
   }
 ]
