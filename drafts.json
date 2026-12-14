@@ -8432,5 +8432,22 @@
     "content_type": "single_image",
     "created_at": "2026-12-13T23:57:41.556024+00:00",
     "status": "pending"
+  },
+  {
+    "category": "design & visuals",
+    "tool_name": "Midjourney",
+    "caption": "Tired of boring stock photos? Midjourney lets you make exactly what you need.  Just type what you imagine, and this AI brings it to life.  It's like having a personal artist on call.  Perfect for making your posts stand out.",
+    "hashtags": "#AIart #GraphicDesign #Visuals #ContentCreation #MarketingTools #DesignInspiration #AItools #DigitalArt #SocialMediaTips #SmallBusiness #Entrepreneur #CreativeTools #MidjourneyArt #AIforBusiness #MarketingStrategy #VisualMarketing",
+    "image_paths": [
+      "posts/single/1797222638_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797222638_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-14T04:30:38.136708+00:00",
+    "status": "pending"
   }
 ]
