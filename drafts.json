@@ -8483,5 +8483,30 @@
     "content_type": "single_image",
     "created_at": "2026-12-15T05:25:33.975319+00:00",
     "status": "pending"
+  },
+  {
+    "category": "coding & debugging",
+    "tool_name": "CodePilot AI",
+    "caption": "Are you tired of wrestling with stubborn bugs?  Coding and debugging can be a major time drain, leading to frustration and delayed projects.\n\nImagine a world where AI helps you find and fix errors in seconds.  This is now a reality with advanced AI coding assistants.  They analyze your code, identify issues you might miss, and even suggest solutions.  This means cleaner code, faster development, and more time to focus on innovation.\n\nReady to supercharge your coding and debugging process? Explore how AI tools can revolutionize your workflow and boost your productivity.",
+    "hashtags": "#AItools #CodingAI #DebugAI #AICodingAssistant #ProgrammingHelp #CodeOptimization #SoftwareDevelopment #TechTools #DeveloperLife #AIinTech #FutureofCoding #BugFixing #AIforDevelopers #ProductivityTools #DevOps #AIInnovation #SmartCoding #TechSolutions #CodingTips #AICommunity",
+    "image_paths": [
+      "posts/single/1797332192_carousel_slide_1.png",
+      "posts/single/1797332192_carousel_slide_2.png",
+      "posts/single/1797332192_carousel_slide_3.png",
+      "posts/single/1797332192_carousel_slide_4.png",
+      "posts/single/1797332192_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797332192_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797332192_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797332192_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797332192_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797332192_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2026-12-15T10:56:32.699367+00:00",
+    "status": "pending"
   }
 ]
