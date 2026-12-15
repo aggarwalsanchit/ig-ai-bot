@@ -8466,5 +8466,22 @@
     "content_type": "single_image",
     "created_at": "2026-12-14T19:55:24.611872+00:00",
     "status": "pending"
+  },
+  {
+    "category": "writing & content creation",
+    "tool_name": "ChatGPT",
+    "caption": "Staring at a blank screen again? Feeling stuck on what to write about? Coming up with fresh blog post ideas can take ages.\n\nChatGPT is your new best friend for this. Just ask it for blog post ideas on any topic. It will give you a long list of options. You'll find something great to write about in minutes. No more writer's block!",
+    "hashtags": "#AItools #ContentCreation #WritingTips #BlogIdeas #AIwriting #ChatGPT #MarketingTips #ContentStrategy #DigitalMarketing #FreelanceWriter #SmallBusiness #ProductivityHacks #SaveTime #WriterLife #AIforBusiness",
+    "image_paths": [
+      "posts/single/1797312333_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797312333_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-15T05:25:33.975319+00:00",
+    "status": "pending"
   }
 ]
