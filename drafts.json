@@ -8542,5 +8542,30 @@
     "content_type": "single_image",
     "created_at": "2026-12-16T03:50:21.106304+00:00",
     "status": "pending"
+  },
+  {
+    "category": "design & visuals",
+    "tool_name": "Visual AI",
+    "caption": "Are you tired of spending hours on design?  Imagine creating beautiful, unique visuals for your brand with just a few words. AI is making that a reality.\n\nThis carousel explores how AI tools can revolutionize your design process, from overcoming creative blocks to producing professional-grade imagery. Discover the power of AI to bring your vision to life.\n\nSwipe through to see how easy and effective AI design can be. Get ready to see your content shine!",
+    "hashtags": "#AItools #AIDesign #GraphicDesign #Visuals #CreativeAI #ImageGeneration #ContentCreation #DigitalArt #DesignInspiration #AIPowered #TechTools #Innovation #MarketingTools #SocialMediaDesign #VisualStorytelling #FutureOfDesign #AICommunity #DesignTech",
+    "image_paths": [
+      "posts/single/1797403445_carousel_slide_1.png",
+      "posts/single/1797403445_carousel_slide_2.png",
+      "posts/single/1797403445_carousel_slide_3.png",
+      "posts/single/1797403445_carousel_slide_4.png",
+      "posts/single/1797403445_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797403445_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797403445_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797403445_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797403445_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797403445_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2026-12-16T06:44:05.028075+00:00",
+    "status": "pending"
   }
 ]
