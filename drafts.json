@@ -8525,5 +8525,22 @@
     "content_type": "single_image",
     "created_at": "2026-12-15T23:41:05.481357+00:00",
     "status": "pending"
+  },
+  {
+    "category": "scheduling & meetings",
+    "tool_name": "Clockwise",
+    "caption": "Tired of endless email chains just to book a meeting?  It's a huge time suck, right?\n\nClockwise is a smart AI assistant that looks at everyone's calendars. It finds the perfect time when all your attendees are free, without you lifting a finger.  No more back-and-forth! Just one meeting link to share.",
+    "hashtags": "#AItools #Productivity #Meetings #Scheduling #WorkSmarter #TimeSaver #Automation #Calendar #AI #BusinessTools #Efficiency #WorkLifeBalance #Clockwise #SmartScheduling #Teamwork",
+    "image_paths": [
+      "posts/single/1797393021_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797393021_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-16T03:50:21.106304+00:00",
+    "status": "pending"
   }
 ]
