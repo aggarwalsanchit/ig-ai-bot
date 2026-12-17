@@ -8688,5 +8688,22 @@
     "content_type": "reel",
     "created_at": "2026-12-17T15:15:38.062073+00:00",
     "status": "pending"
+  },
+  {
+    "category": "design & visuals",
+    "tool_name": "Canva Magic Write",
+    "caption": "Ever feel stuck trying to come up with design ideas?  We get it. Staring at a blank canvas can be a real time sink.\n\nThis is where AI can really help out. Tools like Canva's Magic Write can jumpstart your creativity. Just type in a few keywords about your project and it spits out design ideas and even suggested text. It\u2019s like having a brainstorming partner on demand.  Focus on making your vision come alive, not on figuring out where to start.",
+    "hashtags": "#AItools #AIDesign #GraphicDesign #ContentCreation #DesignInspiration #Canva #Visuals #MarketingTips #SmallBusiness #StartupLife #CreativeTools #ProductivityHacks #DigitalArt #SocialMediaDesign #AIforBusiness #TimeSaver",
+    "image_paths": [
+      "posts/single/1797532430_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797532430_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-17T18:33:50.427549+00:00",
+    "status": "pending"
   }
 ]
