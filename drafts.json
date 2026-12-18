@@ -8730,5 +8730,36 @@
     "content_type": "carousel",
     "created_at": "2026-12-18T09:58:15.435023+00:00",
     "status": "pending"
+  },
+  {
+    "category": "writing & content creation",
+    "tool_name": "AI Writer",
+    "caption": "Feeling stuck with your content?  Say goodbye to writer's block forever with the power of AI!\n\nImagine generating blog posts, social media captions, and even entire articles with just a few prompts.  AI writing tools can help you brainstorm, draft, and refine your content faster than ever before.  Focus on your big ideas and let AI handle the heavy lifting.",
+    "hashtags": "#AIwriting #ContentCreation #AItools #DigitalMarketing #WritingTips #Copywriting #MarketingStrategy #SocialMediaMarketing #Productivity #Innovation #TechTools #FutureOfWork #AIforBusiness #ContentStrategy #GenerativeAI",
+    "image_paths": [
+      "posts/reel/1797606621_reel_scene_1.png",
+      "posts/reel/1797606621_reel_scene_2.png",
+      "posts/reel/1797606621_reel_scene_3.png",
+      "posts/reel/1797606621_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797606621_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797606621_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797606621_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797606621_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1797606621.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1797606621.mp4",
+    "text_overlays": [
+      "Blank page blues? \ud83d\udcdd",
+      "AI generates ideas! \ud83d\udca1",
+      "Drafts in seconds! \ud83d\udca8",
+      "Engage your audience! \u2764\ufe0f"
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2026-12-18T15:10:21.815983+00:00",
+    "status": "pending"
   }
 ]
