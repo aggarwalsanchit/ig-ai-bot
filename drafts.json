@@ -8792,5 +8792,30 @@
     "content_type": "reel",
     "created_at": "2026-12-18T18:15:49.042410+00:00",
     "status": "pending"
+  },
+  {
+    "category": "research & summarizing information",
+    "tool_name": "Research AI",
+    "caption": "Feeling overwhelmed by the sheer volume of information out there?  It's easy to get lost in endless articles, reports, and web pages.\n\nImagine a world where you can instantly grasp the core ideas of any text. AI tools are making this a reality, transforming how we research and learn. They can sift through mountains of data and deliver the most crucial points in seconds. This means less time reading and more time understanding and acting on what matters most.",
+    "hashtags": "#AItools #ResearchAI #InformationSummarization #AISolutions #ProductivityHacks #LearnFaster #SmartTools #FutureOfResearch #AIforBusiness #AIforStudents #KnowledgeManagement #DataAnalysis #TechTools #Innovation #DigitalLearning #AIRevolution #ResearchMadeEasy #SmartResearch",
+    "image_paths": [
+      "posts/single/1797672833_carousel_slide_1.png",
+      "posts/single/1797672833_carousel_slide_2.png",
+      "posts/single/1797672833_carousel_slide_3.png",
+      "posts/single/1797672833_carousel_slide_4.png",
+      "posts/single/1797672833_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797672833_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797672833_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797672833_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797672833_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797672833_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2026-12-19T09:33:53.983352+00:00",
+    "status": "pending"
   }
 ]
