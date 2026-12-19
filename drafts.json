@@ -8848,5 +8848,36 @@
     "content_type": "reel",
     "created_at": "2026-12-19T14:26:04.033521+00:00",
     "status": "pending"
+  },
+  {
+    "category": "design & visuals",
+    "tool_name": "Midjourney Magic",
+    "caption": "Tired of staring at a blank canvas? AI is here to revolutionize your design process!\n\nFrom concept art to stunning marketing visuals, these tools can bring your wildest ideas to life in seconds. Say goodbye to creative burnout and hello to endless inspiration. Get ready to see your projects in a whole new light.",
+    "hashtags": "#AIart #DesignTools #CreativeAI #Midjourney #AIgenerated #VisualDesign #GraphicDesign #ArtTech #DigitalArt #AIcreativity #Innovation #FutureOfDesign #AIcommunity #Visuals",
+    "image_paths": [
+      "posts/reel/1797702391_reel_scene_1.png",
+      "posts/reel/1797702391_reel_scene_2.png",
+      "posts/reel/1797702391_reel_scene_3.png",
+      "posts/reel/1797702391_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797702391_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797702391_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797702391_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797702391_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1797702391.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1797702391.mp4",
+    "text_overlays": [
+      "Imagine Anything \ud83d\udcad",
+      "AI Creates Magic \u2728",
+      "Beyond Imagination \ud83d\ude80",
+      "Your Vision, Realized! \ud83c\udfa8"
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2026-12-19T17:46:31.782795+00:00",
+    "status": "pending"
   }
 ]
