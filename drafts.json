@@ -8935,5 +8935,36 @@
     "content_type": "reel",
     "created_at": "2026-12-20T14:42:40.323594+00:00",
     "status": "pending"
+  },
+  {
+    "category": "coding & debugging",
+    "tool_name": "AI Coder Bot",
+    "caption": "Tired of wrestling with complex code and endless debugging cycles? Imagine breezing through your projects with the power of AI by your side.\n\nAI coding assistants are transforming how we build. They help you write cleaner code, catch errors before they become problems, and even suggest solutions, letting you focus on the creative and innovative aspects of development.",
+    "hashtags": "#AItools #AICoding #Programming #Developers #Tech #Innovation #SoftwareDevelopment #CodingLife #AIassistant #FutureOfTech #BugFixing #CodeOptimization #DevTools #LearnToCode",
+    "image_paths": [
+      "posts/reel/1797789213_reel_scene_1.png",
+      "posts/reel/1797789213_reel_scene_2.png",
+      "posts/reel/1797789213_reel_scene_3.png",
+      "posts/reel/1797789213_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797789213_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797789213_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797789213_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797789213_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1797789213.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1797789213.mp4",
+    "text_overlays": [
+      "Stuck on code?",
+      "AI to the rescue! \u26a1",
+      "Debug in seconds! \ud83d\udc1e",
+      "Build your dreams! \u2728"
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2026-12-20T17:53:33.428269+00:00",
+    "status": "pending"
   }
 ]
