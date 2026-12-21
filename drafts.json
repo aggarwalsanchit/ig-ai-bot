@@ -8991,5 +8991,22 @@
     "content_type": "carousel",
     "created_at": "2026-12-21T11:03:20.415484+00:00",
     "status": "pending"
+  },
+  {
+    "category": "scheduling & meetings",
+    "tool_name": "Clockwise",
+    "caption": "Tired of the meeting invite dance? You know, the one where you try to find a time everyone is free. It's a total time suck.\n\nClockwise is your new best friend. It connects to your calendar and knows everyone's availability. Then, it suggests the perfect meeting slot, no more endless replies. It even moves flexible meetings to make space for focus time.",
+    "hashtags": "#AItools #Productivity #Meetings #Scheduling #WorkLife #TimeSaver #Automation #BusinessTools #SmartWork #Efficiency #Teamwork #Clockwise",
+    "image_paths": [
+      "posts/single/1797889615_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797889615_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-21T21:46:55.623720+00:00",
+    "status": "pending"
   }
 ]
