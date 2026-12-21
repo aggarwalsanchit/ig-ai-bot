@@ -8966,5 +8966,30 @@
     "content_type": "reel",
     "created_at": "2026-12-20T17:53:33.428269+00:00",
     "status": "pending"
+  },
+  {
+    "category": "research & summarizing information",
+    "tool_name": "AI Research",
+    "caption": "Tired of spending hours sifting through endless research papers and articles?  AI tools are revolutionizing how we gather and understand information.\n\nImagine instantly getting the core takeaways from dense reports or lengthy articles.  These AI assistants can summarize complex topics, saving you precious time and mental energy. Focus on what truly matters and make faster, informed decisions.\n\nReady to supercharge your research workflow?  Discover how AI can bring clarity and efficiency to your information gathering.  Click the link in our bio to find the perfect tool for you!",
+    "hashtags": "#AItools #ResearchAI #AISummarization #InformationOverload #ProductivityHacks #StudySmart #WorkSmarter #AIforStudents #AIforsuccess #DigitalTools #TechTools #Innovation #FutureofWork #KnowledgeIsPower #SmartResearch #AIinsights #LearnFaster #Efficiency",
+    "image_paths": [
+      "posts/single/1797851000_carousel_slide_1.png",
+      "posts/single/1797851000_carousel_slide_2.png",
+      "posts/single/1797851000_carousel_slide_3.png",
+      "posts/single/1797851000_carousel_slide_4.png",
+      "posts/single/1797851000_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797851000_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797851000_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797851000_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797851000_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797851000_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2026-12-21T11:03:20.415484+00:00",
+    "status": "pending"
   }
 ]
