@@ -9064,5 +9064,22 @@
     "content_type": "reel",
     "created_at": "2026-12-22T16:00:57.115073+00:00",
     "status": "pending"
+  },
+  {
+    "category": "writing & content creation",
+    "tool_name": "Jasper",
+    "caption": "Staring at a blank page? Jasper can help you beat writer's block and create content quickly.  It helps with blog posts, social media, and more.  Just give it a prompt and watch it go!\n\nThis tool is great for small businesses or anyone who needs to write a lot.  Spend less time typing and more time doing what you love.  Try it out!",
+    "hashtags": "#AIwriting #ContentCreation #JasperAI #AItools #MarketingTools #BusinessGrowth #Productivity #WritingHelp #DigitalMarketing #SmallBusiness #ContentMarketing #AIforBusiness #WorkSmarter",
+    "image_paths": [
+      "posts/single/1797969531_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1797969531_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-22T19:58:51.474700+00:00",
+    "status": "pending"
   }
 ]
