@@ -9033,5 +9033,36 @@
     "content_type": "carousel",
     "created_at": "2026-12-22T10:39:40.067864+00:00",
     "status": "pending"
+  },
+  {
+    "category": "data entry & spreadsheets",
+    "tool_name": "AI Data Entry",
+    "caption": "Tired of drowning in spreadsheets and mind-numbing data entry?  There's a smarter way to work!\n\nLet AI take the wheel! Imagine hours saved, fewer mistakes, and more brainpower for what truly matters. Say goodbye to tedious tasks and hello to efficiency.\n\nReady to transform your workflow?  Explore the power of AI for your data.",
+    "hashtags": "#AItools #DataEntry #Spreadsheets #Automation #Productivity #Tech #Innovation #Business #Efficiency #WorkSmarter #AIRevolution #FutureOfWork #DigitalTransformation #SmallBusiness",
+    "image_paths": [
+      "posts/reel/1797955257_reel_scene_1.png",
+      "posts/reel/1797955257_reel_scene_2.png",
+      "posts/reel/1797955257_reel_scene_3.png",
+      "posts/reel/1797955257_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797955257_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797955257_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797955257_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1797955257_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1797955257.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1797955257.mp4",
+    "text_overlays": [
+      "Data Entry Nightmare \ud83d\ude35",
+      "AI to the Rescue! \ud83e\uddb8",
+      "Speed & Accuracy! \u26a1\ufe0f",
+      "Unlock Your Time! \u23f3"
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2026-12-22T16:00:57.115073+00:00",
+    "status": "pending"
   }
 ]
