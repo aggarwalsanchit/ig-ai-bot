@@ -9137,5 +9137,22 @@
     "content_type": "reel",
     "created_at": "2026-12-23T15:54:47.611499+00:00",
     "status": "pending"
+  },
+  {
+    "category": "scheduling & meetings",
+    "tool_name": "Calendly",
+    "caption": "Tired of endless back-and-forth emails just to schedule a quick chat?  It's a major time suck when you're trying to get work done.\n\nCalendly is your new best friend for meetings. You set your availability, share a link, and people pick a time that works for them. It automatically adds it to your calendar and theirs. Easy peasy!\n\nNo more double bookings or awkward 'what about Tuesday?' conversations. Get back to actually doing your work, not just planning it.",
+    "hashtags": "#AItools #meetinghacks #scheduling #productivity #worksmart #timesaver #calendly #businesshacks #officehacks #automation #efficiency #jobtips #careeradvice #remotework #virtualmeetings #agendasetting",
+    "image_paths": [
+      "posts/single/1798054818_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798054818_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-23T19:40:18.429473+00:00",
+    "status": "pending"
   }
 ]
