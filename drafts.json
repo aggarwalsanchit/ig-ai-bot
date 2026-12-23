@@ -9106,5 +9106,36 @@
     "content_type": "carousel",
     "created_at": "2026-12-23T10:42:45.864107+00:00",
     "status": "pending"
+  },
+  {
+    "category": "research & summarizing information",
+    "tool_name": "AI Summarizers",
+    "caption": "Feeling swamped by articles, reports, or long videos? We get it! Spending hours trying to sift through mountains of information is exhausting and time-consuming.\n\nImagine getting the gist of complex topics in seconds. AI summarization tools are here to revolutionize how you learn and stay informed. Save your precious time and unlock deeper understanding, effortlessly.",
+    "hashtags": "#AItools #AISummary #ResearchHacks #Productivity #LearnFast #AIRevolution #InfoOverload #SmartTools #DigitalLearning #KnowledgeIsPower #AIforStudents #WorkSmarter #TechTools #FutureOfLearning",
+    "image_paths": [
+      "posts/reel/1798041287_reel_scene_1.png",
+      "posts/reel/1798041287_reel_scene_2.png",
+      "posts/reel/1798041287_reel_scene_3.png",
+      "posts/reel/1798041287_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798041287_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798041287_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798041287_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798041287_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1798041287.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1798041287.mp4",
+    "text_overlays": [
+      "Research overload? \ud83e\udd2f",
+      "Instant summaries! \u2705",
+      "Key insights unlocked. \ud83d\udd11",
+      "Master information. \ud83d\udcaa"
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2026-12-23T15:54:47.611499+00:00",
+    "status": "pending"
   }
 ]
