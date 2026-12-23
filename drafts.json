@@ -9081,5 +9081,30 @@
     "content_type": "single_image",
     "created_at": "2026-12-22T19:58:51.474700+00:00",
     "status": "pending"
+  },
+  {
+    "category": "coding & debugging",
+    "tool_name": "Code Companion",
+    "caption": "Tired of wrestling with bugs and slow coding?  Our AI tools are here to revolutionize your development process.\n\nFrom catching errors before they happen to suggesting optimized code, AI is your ultimate coding partner. Spend less time debugging and more time building amazing things.\n\nReady to experience the future of coding? Swipe through to see how AI can make your development journey smoother and more productive.",
+    "hashtags": "#AItools #Coding #Debugging #Programming #Developer #SoftwareDevelopment #AIPowered #CodeAssistant #Tech #Innovation #FutureOfCode #Productivity #CodeLife #DeveloperTools #AICoding #BugFix #LearnToCode #TechTools #AIforDevs #Efficiency",
+    "image_paths": [
+      "posts/single/1798022565_carousel_slide_1.png",
+      "posts/single/1798022565_carousel_slide_2.png",
+      "posts/single/1798022565_carousel_slide_3.png",
+      "posts/single/1798022565_carousel_slide_4.png",
+      "posts/single/1798022565_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798022565_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798022565_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798022565_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798022565_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798022565_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2026-12-23T10:42:45.864107+00:00",
+    "status": "pending"
   }
 ]
