@@ -9154,5 +9154,30 @@
     "content_type": "single_image",
     "created_at": "2026-12-23T19:40:18.429473+00:00",
     "status": "pending"
+  },
+  {
+    "category": "design & visuals",
+    "tool_name": "Visual AI",
+    "caption": "Unlock your creative potential with the power of AI for design and visuals.  Tired of spending hours on graphic design? AI tools can now generate stunning visuals in seconds, from logos to social media posts.\n\nImagine effortlessly creating eye-catching graphics that captivate your audience and drive engagement. Stop letting design challenges hold you back. Discover how AI can revolutionize your visual content creation workflow and give you the edge you need.",
+    "hashtags": "#AItools #AIDesign #GraphicDesign #Visuals #ContentCreation #DigitalArt #AIart #CreativeTools #Marketing #SocialMedia #DesignTech #Innovation #AIrevolution #VisualMarketing #AICreativity #Designer #OnlineTools #TechForCreators #FutureOfDesign #AIpowered",
+    "image_paths": [
+      "posts/single/1798109410_carousel_slide_1.png",
+      "posts/single/1798109410_carousel_slide_2.png",
+      "posts/single/1798109410_carousel_slide_3.png",
+      "posts/single/1798109410_carousel_slide_4.png",
+      "posts/single/1798109410_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798109410_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798109410_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798109410_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798109410_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798109410_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2026-12-24T10:50:10.407680+00:00",
+    "status": "pending"
   }
 ]
