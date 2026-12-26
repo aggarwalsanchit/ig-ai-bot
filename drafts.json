@@ -9300,5 +9300,30 @@
     "content_type": "single_image",
     "created_at": "2026-12-25T19:24:36.205477+00:00",
     "status": "pending"
+  },
+  {
+    "category": "design & visuals",
+    "tool_name": "Visual AI Magic",
+    "caption": "Tired of spending hours on design?  AI is revolutionizing how we create visuals, making stunning graphics accessible to everyone. Say goodbye to creative blocks and hello to effortless visual storytelling.",
+    "hashtags": "#AItools #AIDesign #GraphicDesign #VisualContent #Marketing #SocialMediaMarketing #ContentCreation #DigitalArt #AIArt #DesignInspiration #CreativeTools #AIforBusiness #Visuals #Branding #Innovation #Tech #ArtificialIntelligence #FutureOfDesign #ContentStrategy",
+    "image_paths": [
+      "posts/single/1798281046_carousel_slide_1.png",
+      "posts/single/1798281046_carousel_slide_2.png",
+      "posts/single/1798281046_carousel_slide_3.png",
+      "posts/single/1798281046_carousel_slide_4.png",
+      "posts/single/1798281046_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798281046_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798281046_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798281046_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798281046_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798281046_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2026-12-26T10:30:46.897915+00:00",
+    "status": "pending"
   }
 ]
