@@ -9356,5 +9356,36 @@
     "content_type": "reel",
     "created_at": "2026-12-26T15:01:38.353406+00:00",
     "status": "pending"
+  },
+  {
+    "category": "writing & content creation",
+    "tool_name": "AI Writer Pro",
+    "caption": "Tired of staring at a blank page?  Struggling to find the right words? AI writing tools are here to revolutionize your content creation process.\n\nFrom blog posts and social media captions to website copy and marketing materials, these intelligent assistants can help you overcome writer's block, generate fresh ideas, and produce high-quality content at lightning speed.  Unlock your creative potential and streamline your workflow.  It's time to write smarter, not harder.",
+    "hashtags": "#AIwriting #ContentCreation #AItools #WritingTips #Marketing #DigitalMarketing #ContentMarketing #AIforBusiness #Productivity #CreativeWriting #SMM #Copywriting #ArtificialIntelligence #TechTools #Innovation #GetCreative",
+    "image_paths": [
+      "posts/reel/1798308932_reel_scene_1.png",
+      "posts/reel/1798308932_reel_scene_2.png",
+      "posts/reel/1798308932_reel_scene_3.png",
+      "posts/reel/1798308932_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798308932_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798308932_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798308932_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798308932_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1798308932.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1798308932.mp4",
+    "text_overlays": [
+      "Brainstorm Ideas!",
+      "Write Faster!",
+      "Perfect Your Copy!",
+      "Content Magic! \u2728"
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2026-12-26T18:15:32.483269+00:00",
+    "status": "pending"
   }
 ]
