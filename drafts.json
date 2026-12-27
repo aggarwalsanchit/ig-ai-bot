@@ -9387,5 +9387,30 @@
     "content_type": "reel",
     "created_at": "2026-12-26T18:15:32.483269+00:00",
     "status": "pending"
+  },
+  {
+    "category": "coding & debugging",
+    "tool_name": "Code Genius AI",
+    "caption": "Struggling with endless lines of code and frustrating bugs?  What if you could slash your debugging time and write cleaner, more efficient code? AI tools are revolutionizing how we code, making development faster and more enjoyable than ever before.\n\nDiscover how AI can be your ultimate coding companion. From instantly spotting errors to suggesting optimizations, these tools empower you to focus on innovation, not frustration. Ready to elevate your coding game?",
+    "hashtags": "#AItools #AICoding #Programming #Developer #SoftwareDevelopment #Coding #BugFixing #Tech #Innovation #FutureOfCode #AIforDevelopers #CodeOptimization #ProgrammingTips #ArtificialIntelligence #MachineLearning #DevTools #Productivity #CleanCode",
+    "image_paths": [
+      "posts/single/1798367948_carousel_slide_1.png",
+      "posts/single/1798367948_carousel_slide_2.png",
+      "posts/single/1798367948_carousel_slide_3.png",
+      "posts/single/1798367948_carousel_slide_4.png",
+      "posts/single/1798367948_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798367948_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798367948_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798367948_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798367948_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798367948_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2026-12-27T10:39:08.178675+00:00",
+    "status": "pending"
   }
 ]
