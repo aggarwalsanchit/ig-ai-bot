@@ -9412,5 +9412,22 @@
     "content_type": "carousel",
     "created_at": "2026-12-27T10:39:08.178675+00:00",
     "status": "pending"
+  },
+  {
+    "category": "research & summarizing information",
+    "tool_name": "Perplexity AI",
+    "caption": "Feeling overwhelmed by long articles and research papers?  There's a super easy way to get the main points without reading everything.\n\nPerplexity AI is like a smart friend who can read for you. Just paste in the link or text, and it will give you a clear summary of what's important.\n\nIt\u2019s perfect for quickly understanding new topics or catching up on industry news. Save your precious time and get the info you need fast.",
+    "hashtags": "#AItools #ResearchHacks #Productivity #AISummary #InformationOverload #StudyHacks #WorkSmart #TimeSaver #Learning #Knowledge #GetSmart #QuickLearn #ResearchTools #AIforWork #StudentLife #ProfessionalDevelopment",
+    "image_paths": [
+      "posts/single/1798396393_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798396393_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-27T18:33:13.929891+00:00",
+    "status": "pending"
   }
 ]
