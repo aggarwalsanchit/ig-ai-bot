@@ -9429,5 +9429,30 @@
     "content_type": "single_image",
     "created_at": "2026-12-27T18:33:13.929891+00:00",
     "status": "pending"
+  },
+  {
+    "category": "scheduling & meetings",
+    "tool_name": "AI Schedulers",
+    "caption": "Drowning in scheduling chaos?  We've all been there, spending more time coordinating meetings than actually attending them.  Those endless email chains trying to find a mutual time slot can be incredibly frustrating and unproductive.\n\nBut what if you could hand over all that hassle?  Imagine an intelligent assistant that understands everyone's availability and automatically finds the perfect meeting time.  That's the power of AI scheduling tools.  They are designed to streamline your calendar, reduce back-and-forth, and ensure you get to focus on what truly matters.",
+    "hashtags": "#AItools #AIScheduling #MeetingScheduler #ProductivityHacks #TimeManagement #ArtificialIntelligence #BusinessTools #WorkSmart #Automation #FutureOfWork #AIforBusiness #Efficiency #SmartMeetings #DigitalTools #TechSolutions #CalendarManagement #ProductivityTools #AIRevolution",
+    "image_paths": [
+      "posts/single/1798459961_carousel_slide_1.png",
+      "posts/single/1798459961_carousel_slide_2.png",
+      "posts/single/1798459961_carousel_slide_3.png",
+      "posts/single/1798459961_carousel_slide_4.png",
+      "posts/single/1798459961_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798459961_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798459961_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798459961_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798459961_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798459961_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2026-12-28T12:12:41.856330+00:00",
+    "status": "pending"
   }
 ]
