@@ -9454,5 +9454,22 @@
     "content_type": "carousel",
     "created_at": "2026-12-28T12:12:41.856330+00:00",
     "status": "pending"
+  },
+  {
+    "category": "design & visuals",
+    "tool_name": "Canva Magic Edit",
+    "caption": "Struggling to get that perfect product shot?  Or maybe there's a stray object in your team photo?  Manually editing these things takes ages, right?  We've all been there.\n\nBut what if you could just 'paint' over what you want gone, or even change it to something else?  That's exactly what Canva's Magic Edit feature does.  It uses AI to understand your image and make the changes you want, fast.  It's like having a design assistant in your pocket.",
+    "hashtags": "#AItools #DesignTools #Canva #GraphicDesign #PhotoEditing #AIinDesign #CreativeTools #VisualContent #SmallBusiness #MarketingTools #ContentCreation #Productivity #TimeSaver #AIforCreators",
+    "image_paths": [
+      "posts/single/1798485446_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798485446_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-28T19:17:26.865696+00:00",
+    "status": "pending"
   }
 ]
