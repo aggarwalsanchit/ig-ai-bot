@@ -9488,5 +9488,30 @@
     "content_type": "single_image",
     "created_at": "2026-12-28T23:28:17.490478+00:00",
     "status": "pending"
+  },
+  {
+    "category": "writing & content creation",
+    "tool_name": "Content AI",
+    "caption": "Tired of spending hours on content? Imagine getting high-quality drafts in minutes!  AI writing tools are revolutionizing how we create.\n\nThese powerful assistants can help you overcome writer's block, generate fresh ideas, and produce engaging copy faster than ever before.  Spend less time staring at a blank screen and more time on what truly matters.\n\nReady to transform your content creation process? Discover the possibilities and see how AI can become your ultimate writing partner.",
+    "hashtags": "#AItools #ContentCreation #WritingAI #AIWriter #ContentMarketing #DigitalMarketing #MarketingTools #Productivity #CreativeWriting #Copywriting #Blogging #SocialMediaContent #AItechnology #FutureOfWork #MarketingStrategy #ContentStrategy #AIforBusiness #Innovation #TechTools #CreativeProcess",
+    "image_paths": [
+      "posts/single/1798543828_carousel_slide_1.png",
+      "posts/single/1798543828_carousel_slide_2.png",
+      "posts/single/1798543828_carousel_slide_3.png",
+      "posts/single/1798543828_carousel_slide_4.png",
+      "posts/single/1798543828_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798543828_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798543828_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798543828_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798543828_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798543828_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2026-12-29T11:30:28.273748+00:00",
+    "status": "pending"
   }
 ]
