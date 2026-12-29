@@ -9544,5 +9544,22 @@
     "content_type": "reel",
     "created_at": "2026-12-29T16:40:59.717989+00:00",
     "status": "pending"
+  },
+  {
+    "category": "research & summarizing information",
+    "tool_name": "ChatGPT",
+    "caption": "Feeling buried under lots of text? We all have those days.  Trying to find the main ideas in long articles or reports can feel like a chore.\n\nBut what if you could get the gist in seconds?  Tools like ChatGPT can do just that. You can paste in your text, or give it a link, and ask for a summary. It pulls out the most important bits so you can understand what you need to know, super fast.",
+    "hashtags": "#AItools #ResearchHelp #Summarizer #ProductivityHacks #WorkSmart #InformationOverload #ChatGPT #TimeSaver #StudyTips #BusinessTips #ContentCreation #LearningFaster",
+    "image_paths": [
+      "posts/single/1798577694_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798577694_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-29T20:54:54.963931+00:00",
+    "status": "pending"
   }
 ]
