@@ -9561,5 +9561,30 @@
     "content_type": "single_image",
     "created_at": "2026-12-29T20:54:54.963931+00:00",
     "status": "pending"
+  },
+  {
+    "category": "scheduling & meetings",
+    "tool_name": "AI Schedulers",
+    "caption": "Tired of the never-ending email ping-pong just to schedule a simple meeting? It's a common pain point that eats away at our precious time and focus.\n\nImagine a world where your calendar fills itself with optimal meeting slots, all handled by intelligent AI. This isn't science fiction; it's the reality of AI scheduling tools. They streamline the entire process, from finding the perfect time to sending out invites and syncing calendars, freeing you up to do what truly matters.\n\nEmbrace efficiency and focus on your core tasks. Explore the power of AI for your scheduling needs and experience a more productive workday.",
+    "hashtags": "#AItools #AIScheduling #MeetingProductivity #TimeManagement #ProductivityHacks #FutureOfWork #SmartTools #Automation #WorkSmarter #BusinessTools #AIforBusiness #Efficiency #TeamCollaboration #DigitalNomad #TechTools #AIRevolution #ProductivityTips #MeetingManagement",
+    "image_paths": [
+      "posts/single/1798628918_carousel_slide_1.png",
+      "posts/single/1798628918_carousel_slide_2.png",
+      "posts/single/1798628918_carousel_slide_3.png",
+      "posts/single/1798628918_carousel_slide_4.png",
+      "posts/single/1798628918_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798628918_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798628918_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798628918_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798628918_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798628918_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2026-12-30T11:08:38.976804+00:00",
+    "status": "pending"
   }
 ]
