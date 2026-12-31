@@ -9690,5 +9690,22 @@
     "content_type": "reel",
     "created_at": "2026-12-31T16:36:28.901838+00:00",
     "status": "pending"
+  },
+  {
+    "category": "research & summarizing information",
+    "tool_name": "Perplexity AI",
+    "caption": "Feeling buried in articles and reports?  It's hard to find the answers you need fast.  Let AI help you cut through the noise.\n\nPerplexity AI is like a smart librarian for the internet.  Just ask it a question, and it finds the best info for you. It even shows you where the answers came from so you can trust it.  Great for school projects, work reports, or just learning something new. Stop wasting time digging. Start getting answers.",
+    "hashtags": "#AItools #ResearchAI #Summarize #Productivity #WorkHacks #InformationOverload #AISolutions #SmartTools #Learning #GetAnswers #Efficiency #FutureOfWork #TechForGood #AIforBusiness #StudyTips #ContentCreation",
+    "image_paths": [
+      "posts/single/1798749514_post_image.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798749514_post_image.png"
+    ],
+    "is_carousel": false,
+    "is_reel": false,
+    "content_type": "single_image",
+    "created_at": "2026-12-31T20:38:34.823726+00:00",
+    "status": "pending"
   }
 ]
