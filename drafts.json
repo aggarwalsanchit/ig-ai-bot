@@ -9659,5 +9659,36 @@
     "content_type": "carousel",
     "created_at": "2026-12-31T11:27:23.889868+00:00",
     "status": "pending"
+  },
+  {
+    "category": "coding & debugging",
+    "tool_name": "Code Helper",
+    "caption": "Tired of wrestling with pesky code bugs that derail your progress?  Imagine a coding companion that spots errors before you even realize they're there.\n\nThat's the power of AI in debugging!  Spend less time hunting for typos and more time bringing your amazing ideas to life. Get ready to build faster and smarter.",
+    "hashtags": "#AItools #Coding #Debugging #Programming #SoftwareDevelopment #Developer #Tech #Innovation #ArtificialIntelligence #CodeLife #BugFix #Productivity #TechTips #FutureOfCode",
+    "image_paths": [
+      "posts/reel/1798734988_reel_scene_1.png",
+      "posts/reel/1798734988_reel_scene_2.png",
+      "posts/reel/1798734988_reel_scene_3.png",
+      "posts/reel/1798734988_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798734988_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798734988_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798734988_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798734988_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1798734988.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1798734988.mp4",
+    "text_overlays": [
+      "Syntax errors?",
+      "Logic bugs?",
+      "AI to the rescue!",
+      "Perfect code, fast!"
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2026-12-31T16:36:28.901838+00:00",
+    "status": "pending"
   }
 ]
