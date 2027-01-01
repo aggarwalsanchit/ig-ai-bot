@@ -9732,5 +9732,36 @@
     "content_type": "carousel",
     "created_at": "2027-01-01T11:42:32.255552+00:00",
     "status": "pending"
+  },
+  {
+    "category": "design & visuals",
+    "tool_name": "Midjourney",
+    "caption": "Feeling uninspired? Struggling to bring your visual ideas to life? AI design tools are here to revolutionize your creative process.\n\nImagine typing a simple prompt and watching breathtaking images appear. From concept art to social media graphics, the possibilities are endless. Ditch the creative blocks and embrace the future of design.",
+    "hashtags": "#AIart #AIDesign #VisualContent #CreativeTools #DigitalArt #Midjourney #AICommunity #GraphicDesign #Innovation #ArtTech #GenerativeArt #ContentCreation #FutureOfDesign #AIRevolution #DesignInspo #ArtificalIntelligence",
+    "image_paths": [
+      "posts/reel/1798822292_reel_scene_1.png",
+      "posts/reel/1798822292_reel_scene_2.png",
+      "posts/reel/1798822292_reel_scene_3.png",
+      "posts/reel/1798822292_reel_scene_4.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798822292_reel_scene_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798822292_reel_scene_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798822292_reel_scene_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/1798822292_reel_scene_4.png"
+    ],
+    "video_path": "posts/reel/reel_1798822292.mp4",
+    "video_url": "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/reel/reel_1798822292.mp4",
+    "text_overlays": [
+      "Unleash Your Creativity",
+      "Describe, Design, Done! \ud83c\udfa8",
+      "Endless Visuals Await",
+      "Wow Your Audience! \ud83e\udd29"
+    ],
+    "is_carousel": false,
+    "is_reel": true,
+    "content_type": "reel",
+    "created_at": "2027-01-01T16:51:32.854762+00:00",
+    "status": "pending"
   }
 ]
