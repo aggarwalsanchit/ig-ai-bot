@@ -9707,5 +9707,30 @@
     "content_type": "single_image",
     "created_at": "2026-12-31T20:38:34.823726+00:00",
     "status": "pending"
+  },
+  {
+    "category": "scheduling & meetings",
+    "tool_name": "AI Schedulers",
+    "caption": "Tired of endless calendar Tetris? We get it. Scheduling meetings can feel like a full-time job itself, stealing precious time and energy away from what truly matters.\n\nImagine a world where your calendar magically arranges itself. AI scheduling tools are here to make that a reality. They handle the tedious back-and-forth, finding the perfect time that works for everyone, so you can focus on crushing your goals.",
+    "hashtags": "#AItools #Scheduling #MeetingAutomation #ProductivityHacks #ArtificialIntelligence #TimeManagement #WorkSmarter #BusinessTools #FutureOfWork #AIforBusiness #CalendarManagement #SmartTools #Efficiency #TechInnovation #AIRevolution #DigitalTools #ProductivityBoost #Automation",
+    "image_paths": [
+      "posts/single/1798803752_carousel_slide_1.png",
+      "posts/single/1798803752_carousel_slide_2.png",
+      "posts/single/1798803752_carousel_slide_3.png",
+      "posts/single/1798803752_carousel_slide_4.png",
+      "posts/single/1798803752_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798803752_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798803752_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798803752_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798803752_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798803752_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2027-01-01T11:42:32.255552+00:00",
+    "status": "pending"
   }
 ]
