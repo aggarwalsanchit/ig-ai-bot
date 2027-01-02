@@ -9780,5 +9780,30 @@
     "content_type": "single_image",
     "created_at": "2027-01-01T20:58:34.496546+00:00",
     "status": "pending"
+  },
+  {
+    "category": "writing & content creation",
+    "tool_name": "AI Writer Pro",
+    "caption": "Are you tired of staring at a blank page? Content creation doesn't have to be a struggle.\n\nAI writing tools are revolutionizing how we brainstorm, draft, and refine our words. Imagine generating unique ideas, crafting compelling copy, and saving hours of precious time. This isn't the future; it's happening now.\n\nReady to experience the magic? Discover how AI can amplify your creativity and boost your output. Tap into the power of AI for your next project.",
+    "hashtags": "#AItools #ContentCreation #WritingAI #AIWriter #DigitalMarketing #Blogging #SocialMediaMarketing #Copywriting #ContentMarketing #Productivity #TechTools #FutureOfWork #CreativeWriting #AIforBusiness #MarketingTools #Innovation #SmallBusiness #Entrepreneurship #Startup #Writer",
+    "image_paths": [
+      "posts/single/1798886630_carousel_slide_1.png",
+      "posts/single/1798886630_carousel_slide_2.png",
+      "posts/single/1798886630_carousel_slide_3.png",
+      "posts/single/1798886630_carousel_slide_4.png",
+      "posts/single/1798886630_carousel_slide_5.png"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798886630_carousel_slide_1.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798886630_carousel_slide_2.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798886630_carousel_slide_3.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798886630_carousel_slide_4.png",
+      "https://raw.githubusercontent.com/aggarwalsanchit/ig-ai-bot/main/posts/single/1798886630_carousel_slide_5.png"
+    ],
+    "is_carousel": true,
+    "is_reel": false,
+    "content_type": "carousel",
+    "created_at": "2027-01-02T10:43:50.070872+00:00",
+    "status": "pending"
   }
 ]
